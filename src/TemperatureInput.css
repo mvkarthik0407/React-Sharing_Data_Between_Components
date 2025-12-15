@@ -1,0 +1,54 @@
+.temperature-input {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.temperature-input:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.temperature-input label {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.temperature-input input {
+  width: 100%;
+  padding: 12px 50px 12px 15px;
+  font-size: 18px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.temperature-input input:focus {
+  border-color: #667eea;
+}
+
+.temperature-input input::placeholder {
+  color: #aaa;
+}
+
+.unit {
+  position: absolute;
+  right: 15px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #667eea;
+  pointer-events: none;
+}
